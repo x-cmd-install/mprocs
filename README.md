@@ -14,11 +14,11 @@ x install mprocs
 
 ## Code insight
 
-Total: **84,435** lines of code across **258** files in the top 5 languages.
+Total: **84,720** lines of code across **258** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 79,764 | 1,885 | 6,214 | 224 |
+| Rust | 80,049 | 1,906 | 6,227 | 224 |
 | Json | 2,109 | 0 | 0 | 6 |
 | Python | 1,192 | 15 | 173 | 16 |
 | JavaScript | 688 | 8 | 74 | 11 |
@@ -38,22 +38,22 @@ Total: **84,435** lines of code across **258** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,827 · **Forks**: 121 · **Open issues**: 182 · **Contributors**: 46
+- **Stars**: 2,826 · **Forks**: 121 · **Open issues**: 182 · **Contributors**: 46
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 53 · **Open PRs**: 0 · **Closed issues**: 145 · **Open issues**: 37 · **Commits**: 618
+- **Releases**: 35 · **Merged PRs**: 53 · **Open PRs**: 0 · **Closed issues**: 145 · **Open issues**: 37 · **Commits**: 621
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-30 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-08-31 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-02 | 6 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-04 | 16 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-09 | 18 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-10-31 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-01 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-01 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-03 | 6 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-05 | 16 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-10 | 18 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for mprocs lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:16:00Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T11:04:28Z._
