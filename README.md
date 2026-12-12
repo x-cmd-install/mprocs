@@ -38,22 +38,22 @@ Total: **91,462** lines of code across **262** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,847 · **Forks**: 122 · **Open issues**: 187 · **Contributors**: 48
+- **Stars**: 2,847 · **Forks**: 122 · **Open issues**: 186 · **Contributors**: 48
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 53 · **Open PRs**: 0 · **Closed issues**: 157 · **Open issues**: 30 · **Commits**: 639
+- **Releases**: 36 · **Merged PRs**: 53 · **Open PRs**: 0 · **Closed issues**: 156 · **Open issues**: 30 · **Commits**: 639
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-12 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-12 | 6 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-14 | 6 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-16 | 17 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-21 | 19 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-12 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-13 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-13 | 6 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-15 | 6 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-17 | 17 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-22 | 19 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -68,6 +68,15 @@ Total: **91,462** lines of code across **262** files in the top 5 languages.
 | [install.sh](https://github.com/pvolok/mprocs/releases/download/v0.11.0/install.sh) | 3.2 KiB | `other` |
 | [SHA256SUMS](https://github.com/pvolok/mprocs/releases/download/v0.11.0/SHA256SUMS) | 664 B | `other` |
 
+## Distribution status
+
+Reported by **19** distros on [repology.org](https://repology.org/project/mprocs). **1** are ✅ on the latest upstream release, **18** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `0.9.6` | ⚠️ outdated |
+| Alpine edge | `0.6.4` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for mprocs lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mprocs` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -77,4 +86,4 @@ Install metadata for mprocs lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:07:56Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:29:50Z._
