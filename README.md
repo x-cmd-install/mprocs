@@ -14,12 +14,12 @@ x install mprocs
 
 ## Code insight
 
-Total: **91,462** lines of code across **262** files in the top 5 languages.
+Total: **91,120** lines of code across **266** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 86,550 | 2,136 | 6,685 | 227 |
-| Json | 2,112 | 0 | 0 | 6 |
+| Rust | 85,779 | 2,095 | 6,934 | 231 |
+| Json | 2,541 | 0 | 0 | 6 |
 | Python | 1,400 | 17 | 194 | 17 |
 | JavaScript | 713 | 10 | 75 | 11 |
 | TypeScript | 227 | 67 | 9 | 1 |
@@ -32,41 +32,41 @@ Total: **91,462** lines of code across **262** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `canary` (2026-12-02)
-- **Last commit**: 2026-12-06
+- **Latest**: `canary` (2026-12-15)
+- **Last commit**: 2026-12-15
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 2,847 · **Forks**: 122 · **Open issues**: 187 · **Contributors**: 48
+- **Stars**: 2,851 · **Forks**: 123 · **Open issues**: 187 · **Contributors**: 48
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 53 · **Open PRs**: 0 · **Closed issues**: 156 · **Open issues**: 31 · **Commits**: 639
+- **Releases**: 37 · **Merged PRs**: 53 · **Open PRs**: 0 · **Closed issues**: 158 · **Open issues**: 29 · **Commits**: 651
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-14 | 3 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-14 | 6 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-16 | 6 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-18 | 17 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-23 | 19 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-15 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-16 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-16 | 7 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-18 | 7 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-20 | 17 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-25 | 20 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [dekit-aarch64-apple-darwin.tar.gz](https://github.com/pvolok/mprocs/releases/download/v0.11.0/dekit-aarch64-apple-darwin.tar.gz) | 2.7 MiB | `native/darwin/arm64` |
-| [dekit-aarch64-unknown-linux-musl.tar.gz](https://github.com/pvolok/mprocs/releases/download/v0.11.0/dekit-aarch64-unknown-linux-musl.tar.gz) | 3.0 MiB | `native/linux/arm64/musl` |
-| [dekit-x86_64-apple-darwin.tar.gz](https://github.com/pvolok/mprocs/releases/download/v0.11.0/dekit-x86_64-apple-darwin.tar.gz) | 2.8 MiB | `native/darwin/x64` |
-| [dekit-x86_64-pc-windows-msvc.zip](https://github.com/pvolok/mprocs/releases/download/v0.11.0/dekit-x86_64-pc-windows-msvc.zip) | 2.9 MiB | `native/win/x64` |
-| [dekit-x86_64-unknown-linux-musl.tar.gz](https://github.com/pvolok/mprocs/releases/download/v0.11.0/dekit-x86_64-unknown-linux-musl.tar.gz) | 3.1 MiB | `native/linux/x64/musl` |
-| [install.ps1](https://github.com/pvolok/mprocs/releases/download/v0.11.0/install.ps1) | 4.7 KiB | `other` |
-| [install.sh](https://github.com/pvolok/mprocs/releases/download/v0.11.0/install.sh) | 3.2 KiB | `other` |
-| [SHA256SUMS](https://github.com/pvolok/mprocs/releases/download/v0.11.0/SHA256SUMS) | 664 B | `other` |
+| [dekit-aarch64-apple-darwin.tar.gz](https://github.com/pvolok/mprocs/releases/download/v0.12.0/dekit-aarch64-apple-darwin.tar.gz) | 2.7 MiB | `native/darwin/arm64` |
+| [dekit-aarch64-unknown-linux-musl.tar.gz](https://github.com/pvolok/mprocs/releases/download/v0.12.0/dekit-aarch64-unknown-linux-musl.tar.gz) | 3.0 MiB | `native/linux/arm64/musl` |
+| [dekit-x86_64-apple-darwin.tar.gz](https://github.com/pvolok/mprocs/releases/download/v0.12.0/dekit-x86_64-apple-darwin.tar.gz) | 2.8 MiB | `native/darwin/x64` |
+| [dekit-x86_64-pc-windows-msvc.zip](https://github.com/pvolok/mprocs/releases/download/v0.12.0/dekit-x86_64-pc-windows-msvc.zip) | 3.0 MiB | `native/win/x64` |
+| [dekit-x86_64-unknown-linux-musl.tar.gz](https://github.com/pvolok/mprocs/releases/download/v0.12.0/dekit-x86_64-unknown-linux-musl.tar.gz) | 3.1 MiB | `native/linux/x64/musl` |
+| [install.ps1](https://github.com/pvolok/mprocs/releases/download/v0.12.0/install.ps1) | 4.7 KiB | `other` |
+| [install.sh](https://github.com/pvolok/mprocs/releases/download/v0.12.0/install.sh) | 3.2 KiB | `other` |
+| [SHA256SUMS](https://github.com/pvolok/mprocs/releases/download/v0.12.0/SHA256SUMS) | 664 B | `other` |
 
 ## Improve this data
 
@@ -77,4 +77,4 @@ Install metadata for mprocs lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:51:29Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:03:52Z._
