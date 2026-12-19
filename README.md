@@ -14,14 +14,14 @@ x install mprocs
 
 ## Code insight
 
-Total: **96,584** lines of code across **269** files in the top 5 languages.
+Total: **97,814** lines of code across **270** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 91,242 | 2,341 | 7,295 | 234 |
-| Json | 2,541 | 0 | 0 | 6 |
-| Python | 1,400 | 17 | 194 | 17 |
-| JavaScript | 713 | 10 | 75 | 11 |
+| Rust | 92,459 | 2,390 | 7,401 | 235 |
+| Json | 2,549 | 0 | 0 | 6 |
+| Python | 1,401 | 17 | 194 | 17 |
+| JavaScript | 714 | 10 | 75 | 11 |
 | TypeScript | 227 | 67 | 9 | 1 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **96,584** lines of code across **269** files in the top 5 languages.
 ## Release
 
 - **Latest**: `canary` (2026-12-15)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-18
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 2,852 · **Forks**: 123 · **Open issues**: 188 · **Contributors**: 48
+- **Stars**: 2,854 · **Forks**: 123 · **Open issues**: 188 · **Contributors**: 48
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 53 · **Open PRs**: 0 · **Closed issues**: 158 · **Open issues**: 30 · **Commits**: 654
+- **Releases**: 37 · **Merged PRs**: 53 · **Open PRs**: 0 · **Closed issues**: 158 · **Open issues**: 30 · **Commits**: 661
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-19 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-19 | 7 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-21 | 7 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-23 | 15 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-28 | 20 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-19 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-20 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-20 | 7 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-22 | 7 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-24 | 15 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-29 | 20 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -68,15 +68,6 @@ Total: **96,584** lines of code across **269** files in the top 5 languages.
 | [install.sh](https://github.com/pvolok/mprocs/releases/download/v0.12.0/install.sh) | 3.2 KiB | `other` |
 | [SHA256SUMS](https://github.com/pvolok/mprocs/releases/download/v0.12.0/SHA256SUMS) | 664 B | `other` |
 
-## Distribution status
-
-Reported by **19** distros on [repology.org](https://repology.org/project/mprocs). **1** are ✅ on the latest upstream release, **18** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `0.9.6` | ⚠️ outdated |
-| Alpine edge | `0.6.4` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for mprocs lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `mprocs` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -86,4 +77,4 @@ Install metadata for mprocs lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:45:03Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:33:50Z._
