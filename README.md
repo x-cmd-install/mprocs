@@ -14,11 +14,11 @@ x install mprocs
 
 ## Code insight
 
-Total: **97,814** lines of code across **270** files in the top 5 languages.
+Total: **98,864** lines of code across **270** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 92,459 | 2,390 | 7,401 | 235 |
+| Rust | 93,509 | 2,410 | 7,461 | 235 |
 | Json | 2,549 | 0 | 0 | 6 |
 | Python | 1,401 | 17 | 194 | 17 |
 | JavaScript | 714 | 10 | 75 | 11 |
@@ -33,7 +33,7 @@ Total: **97,814** lines of code across **270** files in the top 5 languages.
 ## Release
 
 - **Latest**: `canary` (2026-12-15)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-21
 - **Assets in release**: 8
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **97,814** lines of code across **270** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 53 · **Open PRs**: 0 · **Closed issues**: 158 · **Open issues**: 31 · **Commits**: 661
+- **Releases**: 37 · **Merged PRs**: 53 · **Open PRs**: 0 · **Closed issues**: 158 · **Open issues**: 31 · **Commits**: 662
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-22 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-22 | 7 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-24 | 7 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-26 | 15 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-31 | 20 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-22 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-23 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-23 | 7 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-25 | 7 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-27 | 15 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-01 | 20 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for mprocs lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:11:30Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:54:00Z._
