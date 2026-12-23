@@ -32,41 +32,42 @@ x install mprocs
 
 ## 发布
 
-- **最新版本**: `canary` (2026-12-15)
-- **最近提交**: 2026-12-21
-- **Release 含资产**: 8 个
+- **最新版本**: `v0.12.1` (2026-12-23)
+- **最近提交**: 2026-12-22
+- **Release 含资产**: 9 个
 
 ## 流行度
 
-- **Star**: 2,857 · **Fork**: 124 · **开放 issue**: 189 · **贡献者**: 48
+- **Star**: 2,858 · **Fork**: 124 · **开放 issue**: 189 · **贡献者**: 48
 
 ## 累计统计
 
-- **发布数**: 37 · **已合并 PR**: 53 · **开放 PR**: 0 · **已关闭 issue**: 158 · **开放 issue**: 31 · **提交数**: 662
+- **发布数**: 38 · **已合并 PR**: 53 · **开放 PR**: 0 · **已关闭 issue**: 159 · **开放 issue**: 30 · **提交数**: 663
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-23 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-23 | 7 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-25 | 7 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-27 | 15 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-01 | 20 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-23 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-24 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-24 | 8 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-26 | 8 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-28 | 16 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-02 | 21 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [dekit-aarch64-apple-darwin.tar.gz](https://github.com/pvolok/mprocs/releases/download/v0.12.0/dekit-aarch64-apple-darwin.tar.gz) | 2.7 MiB | `native/darwin/arm64` |
-| [dekit-aarch64-unknown-linux-musl.tar.gz](https://github.com/pvolok/mprocs/releases/download/v0.12.0/dekit-aarch64-unknown-linux-musl.tar.gz) | 3.0 MiB | `native/linux/arm64/musl` |
-| [dekit-x86_64-apple-darwin.tar.gz](https://github.com/pvolok/mprocs/releases/download/v0.12.0/dekit-x86_64-apple-darwin.tar.gz) | 2.8 MiB | `native/darwin/x64` |
-| [dekit-x86_64-pc-windows-msvc.zip](https://github.com/pvolok/mprocs/releases/download/v0.12.0/dekit-x86_64-pc-windows-msvc.zip) | 3.0 MiB | `native/win/x64` |
-| [dekit-x86_64-unknown-linux-musl.tar.gz](https://github.com/pvolok/mprocs/releases/download/v0.12.0/dekit-x86_64-unknown-linux-musl.tar.gz) | 3.1 MiB | `native/linux/x64/musl` |
-| [install.ps1](https://github.com/pvolok/mprocs/releases/download/v0.12.0/install.ps1) | 4.7 KiB | `other` |
-| [install.sh](https://github.com/pvolok/mprocs/releases/download/v0.12.0/install.sh) | 3.2 KiB | `other` |
-| [SHA256SUMS](https://github.com/pvolok/mprocs/releases/download/v0.12.0/SHA256SUMS) | 664 B | `other` |
+| [dekit-aarch64-apple-darwin.tar.gz](https://github.com/pvolok/mprocs/releases/download/v0.12.1/dekit-aarch64-apple-darwin.tar.gz) | 2.8 MiB | `native/darwin/arm64` |
+| [dekit-aarch64-unknown-linux-musl.tar.gz](https://github.com/pvolok/mprocs/releases/download/v0.12.1/dekit-aarch64-unknown-linux-musl.tar.gz) | 3.2 MiB | `native/linux/arm64/musl` |
+| [dekit-armv7-unknown-linux-musleabihf.tar.gz](https://github.com/pvolok/mprocs/releases/download/v0.12.1/dekit-armv7-unknown-linux-musleabihf.tar.gz) | 3.1 MiB | `native/linux/arm/musl` |
+| [dekit-x86_64-apple-darwin.tar.gz](https://github.com/pvolok/mprocs/releases/download/v0.12.1/dekit-x86_64-apple-darwin.tar.gz) | 3.0 MiB | `native/darwin/x64` |
+| [dekit-x86_64-pc-windows-msvc.zip](https://github.com/pvolok/mprocs/releases/download/v0.12.1/dekit-x86_64-pc-windows-msvc.zip) | 3.1 MiB | `native/win/x64` |
+| [dekit-x86_64-unknown-linux-musl.tar.gz](https://github.com/pvolok/mprocs/releases/download/v0.12.1/dekit-x86_64-unknown-linux-musl.tar.gz) | 3.3 MiB | `native/linux/x64/musl` |
+| [install.ps1](https://github.com/pvolok/mprocs/releases/download/v0.12.1/install.ps1) | 4.7 KiB | `other` |
+| [install.sh](https://github.com/pvolok/mprocs/releases/download/v0.12.1/install.sh) | 3.3 KiB | `other` |
+| [SHA256SUMS](https://github.com/pvolok/mprocs/releases/download/v0.12.1/SHA256SUMS) | 774 B | `other` |
 
 ## 改进这些数据
 
@@ -77,4 +78,4 @@ mprocs 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T06:54:01Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T06:23:55Z._
