@@ -42,18 +42,18 @@ Total: **99,959** lines of code across **282** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 38 · **Merged PRs**: 53 · **Open PRs**: 0 · **Closed issues**: 159 · **Open issues**: 30 · **Commits**: 667
+- **Releases**: 38 · **Merged PRs**: 53 · **Open PRs**: 0 · **Closed issues**: 166 · **Open issues**: 23 · **Commits**: 667
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-27 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-27 | 8 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-29 | 8 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-31 | 16 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-05 | 21 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-27 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-28 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-28 | 8 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-30 | 8 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-01 | 16 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-06 | 21 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for mprocs lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:21:06Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:10:21Z._
