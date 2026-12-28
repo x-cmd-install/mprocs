@@ -14,11 +14,11 @@ x install mprocs
 
 ## Code insight
 
-Total: **99,959** lines of code across **282** files in the top 5 languages.
+Total: **102,256** lines of code across **288** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 94,604 | 2,442 | 7,684 | 247 |
+| Rust | 96,900 | 2,488 | 7,908 | 253 |
 | Json | 2,549 | 0 | 0 | 6 |
 | Python | 1,401 | 17 | 194 | 17 |
 | JavaScript | 714 | 10 | 75 | 11 |
@@ -33,7 +33,7 @@ Total: **99,959** lines of code across **282** files in the top 5 languages.
 ## Release
 
 - **Latest**: `canary` (2026-12-23)
-- **Last commit**: 2026-12-25
+- **Last commit**: 2026-12-27
 - **Assets in release**: 9
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **99,959** lines of code across **282** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 38 · **Merged PRs**: 53 · **Open PRs**: 0 · **Closed issues**: 166 · **Open issues**: 23 · **Commits**: 667
+- **Releases**: 38 · **Merged PRs**: 53 · **Open PRs**: 0 · **Closed issues**: 166 · **Open issues**: 23 · **Commits**: 669
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-28 | 4 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-28 | 8 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-30 | 8 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-01 | 16 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-06 | 21 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-28 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-29 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-29 | 7 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-01 | 8 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-02 | 16 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-07 | 21 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for mprocs lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:10:21Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:05:57Z._
